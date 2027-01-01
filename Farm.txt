@@ -23,7 +23,8 @@ local whitelist =
 "BroknAngels6",
 "Robloxianj8v8q3i6g",
 "N_mp666",
-"rmf93062"
+"rmf93062",
+"roblox_user38754437"
 }
 
 local function isWhitelisted(player)
